@@ -1,4 +1,5 @@
 DB Tables:
+-------------------------
 * Projects
 * Users
 * User_Projects
@@ -6,14 +7,15 @@ DB Tables:
 * User_Roles
 * User_Image
 
+-------------------------
 * Payload_templates
 * Payload_template_mappings
 * Excel_files
 * Excel_Column_mappings
 * Queue_Config
-* db_connection_info
-* certificates_info
-
+* DB_connection_info
+* Certificates_info
+-------------------------
 * Test_Script
 * Test_Steps
 * Test_Script_Run_Info
