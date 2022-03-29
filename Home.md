@@ -1,18 +1,20 @@
-Given I have login into Service Automation Framework Tool
-When I Create Test for Posting Message to MQ
-Then I have validated in Database
-
-Given I have login into Service Automation Framework Tool
-When I Create Test for Posting Message to Solace
-Then I have validated in Database
-
-Given I have login into Service Automation Framework Tool
-When I Create Test for Posting Message to REST Service
-Then I have validated in Database
-
-Given I have login into Service Automation Framework Tool
-When I Create Test for Posting Message to NAS location
-Then I have validated in Database
+-----------------------------------------------------------------
+* Given I have login into Service Automation Framework Tool
+* When I Create Test for Posting Message to MQ
+* Then I have validated in Database
+-----------------------------------------------------------------
+* Given I have login into Service Automation Framework Tool
+* When I Create Test for Posting Message to Solace
+* Then I have validated in Database
+-----------------------------------------------------------------
+* Given I have login into Service Automation Framework Tool
+* When I Create Test for Posting Message to REST Service
+* Then I have validated in Database
+-----------------------------------------------------------------
+* Given I have login into Service Automation Framework Tool
+* When I Create Test for Posting Message to NAS location
+* Then I have validated in Database
+-----------------------------------------------------------------
 
 Users and Projects:
   - SAF_Projects
@@ -20,6 +22,7 @@ Users and Projects:
   - SAF_UserProjects
   - SAF_UserRoles
   - SAF_Images
+-----------------------------------------------------------------
 Resources:
   - SAF_Resource_PayloadTemplates
   - SAF_Resource_PayloadTemplate_Mappings
@@ -33,6 +36,7 @@ Resources:
   - SAF_Resource_Queue_Info
   - SAF_Resource_DB_Info
   - SAF_Resource_Certificate_Info
+-----------------------------------------------------------------
 Tests:
   Basic 3 sections 
     (Payload Info, Test Data Info)
@@ -42,9 +46,11 @@ Tests:
     Call Basic level tests one by one
     Read Output of One Test into Another
     Build a Sequence
+-----------------------------------------------------------------
 TestRun:
   Run Basic Tests
   Run Next Level Tests
+-----------------------------------------------------------------
 Results:
   Have results for each run with Run ID
 
