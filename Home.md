@@ -39,20 +39,20 @@ Resources:
 -----------------------------------------------------------------
 Tests:
   Basic 3 sections 
-    (Payload Info, Test Data Info)
-    (Queue Info)
-    (Validation Info)
+    > (Payload Info, Test Data Info)
+>     (Queue Info)
+>     (Validation Info)
   Next Level
-    Call Basic level tests one by one
-    Read Output of One Test into Another
-    Build a Sequence
+    > Call Basic level tests one by one
+>     Read Output of One Test into Another
+>     Build a Sequence
 -----------------------------------------------------------------
 TestRun:
-  Run Basic Tests
-  Run Next Level Tests
+  > Run Basic Tests
+>   Run Next Level Tests
 -----------------------------------------------------------------
 Results:
-  Have results for each run with Run ID
+  > Have results for each run with Run ID
 
 
   
